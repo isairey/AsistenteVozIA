@@ -165,7 +165,7 @@ Sistema encargado de reproducir respuestas generadas.
 # 📂 Estructura del proyecto
 
 ```bash
-LLM-Voice-Assistant/
+AsistenteVozIA/
 │
 ├── app.py
 ├── requirements.txt
@@ -196,7 +196,7 @@ LLM-Voice-Assistant/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/usuario/llm-voice-assistant.git
+git clone https://github.com/isairey/AsistenteVozIA.git
 ```
 
 ---
@@ -204,7 +204,7 @@ git clone https://github.com/usuario/llm-voice-assistant.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd llm-voice-assistant
+cd AsistenteVozIA
 ```
 
 ---
@@ -379,7 +379,7 @@ git push origin feature/new-feature
 
 <div align="center">
 
-## AI Voice Assistant Developer
+## Isai Reyes - AI Voice Assistant Developer
 
 Desarrollador enfocado en asistentes virtuales, procesamiento de voz e inteligencia artificial 🚀
 
